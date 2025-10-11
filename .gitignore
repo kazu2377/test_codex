@@ -1,0 +1,13 @@
+# Node dependencies
+extension/node_modules/
+
+# Build outputs
+extension/out/
+extension/.vscode-test/
+
+# VS Code packaging artifacts
+*.vsix
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db

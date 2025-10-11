@@ -1,0 +1,60 @@
+{
+  "name": "memo-pad",
+  "displayName": "Memo Pad",
+  "description": "Personal sidebar memo pad for quick notes inside VS Code.",
+  "version": "0.0.1",
+  "publisher": "jtths474",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Productivity"
+  ],
+  "activationEvents": [
+    "onView:memoPad.view"
+  ],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "memoPad",
+          "title": "Memo Pad",
+          "icon": "media/memo.svg"
+        }
+      ]
+    },
+    "views": {
+      "memoPad": [
+        {
+          "id": "memoPad.view",
+          "name": "Memo Pad",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "memoPad.focusView",
+        "title": "Memo Pad: Focus Notes"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint . --ext .ts",
+    "test": "npm run compile && mocha \"out/test/suite/**/*.js\" --ui bdd --color"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.0",
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.75.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.56.0",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.3"
+  }
+}

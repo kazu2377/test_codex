@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: var(--vscode-font-family);
+  color: var(--vscode-foreground);
+  background: var(--vscode-sideBar-background);
+  margin: 0;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mp-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mp-heading {
+  font-size: 14px;
+  margin: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mp-subtext {
+  margin: 0;
+  font-size: 11px;
+  color: var(--vscode-descriptionForeground, var(--vscode-foreground));
+}
+
+.mp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mp-input {
+  width: 100%;
+  resize: vertical;
+  min-height: 60px;
+  border: 1px solid var(--vscode-input-border, transparent);
+  border-radius: 4px;
+  padding: 8px;
+  color: inherit;
+  background: var(--vscode-input-background);
+}
+
+.mp-input:focus {
+  outline: 1px solid var(--vscode-focusBorder);
+}
+
+.mp-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mp-error {
+  flex: 1;
+  min-height: 1em;
+  color: var(--vscode-errorForeground);
+  font-size: 11px;
+}
+
+.mp-add-button {
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.mp-add-button:hover {
+  background: var(--vscode-button-hoverBackground);
+}
+
+.mp-empty {
+  font-size: 12px;
+  color: var(--vscode-descriptionForeground, var(--vscode-foreground));
+  margin: 12px 0 0;
+}
+
+.mp-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mp-item {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  background: var(--vscode-editorWidget-background);
+  border: 1px solid var(--vscode-editorWidget-border, transparent);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.mp-item-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mp-item-text {
+  margin: 0;
+  font-family: inherit;
+  font-size: 12px;
+  white-space: pre-wrap;
+}
+
+.mp-item-meta {
+  font-size: 10px;
+  color: var(--vscode-descriptionForeground, var(--vscode-foreground));
+}
+
+.mp-item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mp-icon-button {
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.mp-icon-button:hover {
+  border-color: var(--vscode-focusBorder);
+  background: var(--vscode-toolbar-hoverBackground, var(--vscode-button-secondaryBackground, rgba(255, 255, 255, 0.08)));
+}
+
+.hidden {
+  display: none !important;
+}
+
