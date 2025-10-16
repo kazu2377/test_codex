@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ログイン</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <h1 class="app-title">アカウントにログイン</h1>
+      <form class="login-form" aria-describedby="form-feedback" id="login-form">
+        <div class="field">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+          <p class="field-feedback" id="email-feedback" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="password">パスワード</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" required minlength="8" />
+          <p class="field-feedback" id="password-feedback" aria-live="polite"></p>
+        </div>
+        <button type="submit" class="submit-button" id="submit-button">ログイン</button>
+        <p class="form-feedback" id="form-feedback" aria-live="assertive"></p>
+      </form>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/validator/13.11.0/validator.min.js" integrity="sha512-Ll9Vn9YujMZE+JvpczR78jCUzOB64bwbO5Sl/XyBvZoXOQ5XHxWq13Std0sClxWYhnzndgMhkAQFVkvJQIH2iw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
